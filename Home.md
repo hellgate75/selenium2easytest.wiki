@@ -23,4 +23,7 @@ Many different features are available at the moment and many other will come soo
 * Sunfire Maven Plugin Integration: Sunfire Maven Plugin integration to execute post unit tests the Selenium 2 test cases and report the UI tests and performance statistics integrating the success status of the Sunfire plugin (`Sunfire-Selenium2-Plugin`)
 
 ### Coming soon features
-
+* Java 8 implementation
+* Framework Plug-in management
+* Clusters access
+* AWS integration
