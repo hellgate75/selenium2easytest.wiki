@@ -8,7 +8,7 @@ This framework has been designed to get the selenium integration tests easy. It 
 
 Many different features are available at the moment and many other will come soon.
 
-### *Provided features *
+### Provided features
 * Execution Server Side Framework: Server side API to execute the test case (TestAutomatedServer)
 * Configurable Test Suite`: Properties file configurable test Suite (TestEngine)
 * Extendable Test Cases: API to define custom classes to run different test case scenarios or to provide further information (BaseTestCase)
@@ -16,11 +16,11 @@ Many different features are available at the moment and many other will come soo
 * Extendable XML Test Cases: API to define custom XML test cases classes and run different features, security actions and so on ... Classes configurable in the XML file (XMLGroupTestCase)
 * Command line interface: Executable class running a the test suite and accepting a custom path for the Test Suite configuration property file (com.selenium2.easy.test.server.Main)
 
-### *Planned features *
+### Planned features
 
 * Maven Plugin: Maven plugin to run the execution as a maven process in the goals `test_compile:connect` (to run the Test Suite) and the `test:disconnect` (to dispose and collect the maven statistics from the engine)
 
 * Sunfire Maven Plugin Integration: Sunfire Maven Plugin integration to execute post unit tests the Selenium 2 test cases and report the UI tests and performance statistics integrating the success status of the Sunfire plugin (`Sunfire-Selenium2-Plugin`)
 
-### *Coming soon features *
+### Coming soon features
 
