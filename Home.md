@@ -15,7 +15,7 @@ Many different features are available at the moment and many other will come soo
 * XML Test Case Definition: XML file driven test cases definition (XMLGroupTestCase)
 * Extendable XML Test Cases: API to define custom XML test cases classes and run different features, security actions and so on ... Classes configurable in the XML file (XMLGroupTestCase)
 * Command line interface: Executable class running a the test suite and accepting a custom path for the Test Suite configuration property file (com.selenium2.easy.test.server.Main)
-* Maven Plugin: Maven plugin to run the execution as a maven process in the goals `test_compile:connect` (to run the Test Suite) and the `test:disconnect` (to dispose and collect the maven statistics from the engine)
+* Maven Plugin: Maven plugin to run the execution as a maven process in the goals `test:execute` (to run the Test Suite)
 
 ### Planned features
 
