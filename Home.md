@@ -16,9 +16,9 @@ Many different features are available at the moment and many other will come soo
 * Extendable XML Test Cases: API to define custom XML test cases classes and run different features, security actions and so on ... Classes configurable in the XML file (XMLGroupTestCase)
 * Command line interface: Executable class running a the test suite and accepting a custom path for the Test Suite configuration property file (com.selenium2.easy.test.server.Main)
 * Maven Plugin: Maven plugin to run the execution as a maven process in the goals `test:execute` (to run the Test Suite)
+* UniRest Service Connection: UniRest Test Cases providing java and xml features to connect service without the Selenium2 WebDriver and collecting the service the answer in specific result areas.
 
 ### Planned features
-* UniRest Service Connection: UniRest Test Cases providing java and xml features to connect service without the Selenium2 WebDriver and collecting the service the answer in specific result areas.
 
 * Sunfire Maven Plugin Integration: Sunfire Maven Plugin integration to execute post unit tests the Selenium 2 test cases and report the UI tests and performance statistics integrating the success status of the Sunfire plugin (`Sunfire-Selenium2-Plugin`)
 
